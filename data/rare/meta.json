@@ -1,17 +1,17 @@
 {
- "built": "2026-12-02T07:09:21Z",
+ "built": "2026-12-03T11:50:08Z",
  "country": "Canada",
  "area": "rare",
- "studies": 784,
- "registryTotal": 4114,
- "sites": 2147,
+ "studies": 785,
+ "registryTotal": 4117,
+ "sites": 2148,
  "hcOnly": 106,
  "categories": {
-  "heart": 147,
+  "heart": 148,
   "metabolic": 114,
   "genetic": 226,
-  "immune": 248,
-  "skin": 126,
+  "immune": 249,
+  "skin": 127,
   "blood": 251,
   "rarecancer": 302,
   "musculoskeletal": 144,
@@ -24,7 +24,7 @@
   "raregeneral": 17
  },
  "kinds": {
-  "obs": 150,
+  "obs": 151,
   "treat": 565,
   "diag": 14,
   "support": 55

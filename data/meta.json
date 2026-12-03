@@ -1,31 +1,31 @@
 {
- "built": "2026-12-02T07:09:21Z",
+ "built": "2026-12-03T11:50:08Z",
  "country": "Canada",
  "studies": 4399,
- "registryTotal": 4114,
+ "registryTotal": 4117,
  "areas": {
   "oncology": {
-   "studies": 1243,
-   "sites": 3599
+   "studies": 1241,
+   "sites": 3605
   },
   "neurology": {
-   "studies": 675,
+   "studies": 673,
    "sites": 1389
   },
   "other": {
-   "studies": 2613,
-   "sites": 6722
+   "studies": 2616,
+   "sites": 6745
   },
   "rare": {
-   "studies": 784,
-   "sites": 2147
+   "studies": 785,
+   "sites": 2148
   }
  },
- "hcOnly": 285,
+ "hcOnly": 282,
  "hcNoRegistry": 379,
  "notIncluded": {
-  "ACTIVE_NOT_RECRUITING": 2209,
-  "ENROLLING_BY_INVITATION": 199,
+  "ACTIVE_NOT_RECRUITING": 2207,
+  "ENROLLING_BY_INVITATION": 201,
   "SUSPENDED": 103
  },
  "source": "ClinicalTrials.gov API v2; Health Canada clinical trial search portal"
