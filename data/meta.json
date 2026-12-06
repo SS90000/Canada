@@ -1,28 +1,28 @@
 {
- "built": "2026-12-05T18:15:17Z",
+ "built": "2026-12-06T18:04:44Z",
  "country": "Canada",
- "studies": 4397,
+ "studies": 4425,
  "registryTotal": 4118,
  "areas": {
   "oncology": {
-   "studies": 1239,
+   "studies": 1249,
    "sites": 3605
   },
   "neurology": {
-   "studies": 671,
+   "studies": 676,
    "sites": 1385
   },
   "other": {
-   "studies": 2618,
+   "studies": 2632,
    "sites": 6774
   },
   "rare": {
-   "studies": 786,
+   "studies": 797,
    "sites": 2162
   }
  },
- "hcOnly": 279,
- "hcNoRegistry": 379,
+ "hcOnly": 307,
+ "hcNoRegistry": 386,
  "notIncluded": {
   "ACTIVE_NOT_RECRUITING": 2206,
   "ENROLLING_BY_INVITATION": 201,
