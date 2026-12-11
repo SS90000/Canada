@@ -1,13 +1,13 @@
 {
- "built": "2026-12-10T00:18:18Z",
+ "built": "2026-12-11T02:50:58Z",
  "country": "Canada",
  "area": "neurology",
- "studies": 676,
- "registryTotal": 4127,
- "sites": 1397,
+ "studies": 677,
+ "registryTotal": 4132,
+ "sites": 1406,
  "hcOnly": 52,
  "categories": {
-  "stroke": 109,
+  "stroke": 110,
   "injury": 96,
   "childneuro": 61,
   "dementia": 125,
@@ -24,7 +24,7 @@
  },
  "kinds": {
   "obs": 132,
-  "treat": 401,
+  "treat": 402,
   "diag": 18,
   "support": 125
  },

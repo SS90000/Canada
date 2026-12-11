@@ -1,26 +1,26 @@
 {
- "built": "2026-12-10T00:18:18Z",
+ "built": "2026-12-11T02:50:58Z",
  "country": "Canada",
  "area": "oncology",
- "studies": 1245,
- "registryTotal": 4127,
- "sites": 3617,
- "hcOnly": 117,
+ "studies": 1243,
+ "registryTotal": 4132,
+ "sites": 3604,
+ "hcOnly": 115,
  "categories": {
-  "breast": 155,
+  "breast": 154,
   "prostate": 132,
   "colorectal": 104,
-  "leukemia": 115,
-  "lymphoma": 122,
+  "leukemia": 113,
+  "lymphoma": 121,
   "myeloma": 58,
   "general": 79,
   "childhood": 64,
-  "lung": 186,
+  "lung": 187,
   "sarcoma": 50,
   "solid": 161,
   "gyn": 122,
   "upperGI": 48,
-  "skin": 56,
+  "skin": 57,
   "kidney": 31,
   "brain": 75,
   "neuroendocrine": 19,
@@ -34,9 +34,9 @@
  },
  "kinds": {
   "obs": 144,
-  "treat": 911,
+  "treat": 908,
   "diag": 51,
-  "support": 139
+  "support": 140
  },
  "source": "ClinicalTrials.gov API v2"
 }
