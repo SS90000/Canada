@@ -1,18 +1,18 @@
 {
- "built": "2026-12-19T15:09:04Z",
+ "built": "2026-12-20T15:24:46Z",
  "country": "Canada",
  "area": "neurology",
- "studies": 673,
+ "studies": 674,
  "registryTotal": 4139,
  "sites": 1395,
- "hcOnly": 50,
+ "hcOnly": 51,
  "categories": {
   "stroke": 109,
   "injury": 94,
   "childneuro": 60,
   "dementia": 126,
   "movement": 75,
-  "neuromuscular": 73,
+  "neuromuscular": 74,
   "braintumour": 64,
   "neuroinfect": 4,
   "als": 22,
@@ -24,7 +24,7 @@
  },
  "kinds": {
   "obs": 128,
-  "treat": 402,
+  "treat": 403,
   "diag": 18,
   "support": 125
  },
