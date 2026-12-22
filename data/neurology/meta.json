@@ -1,11 +1,11 @@
 {
- "built": "2026-12-21T19:18:14Z",
+ "built": "2026-12-22T17:02:58Z",
  "country": "Canada",
  "area": "neurology",
  "studies": 674,
- "registryTotal": 4139,
- "sites": 1395,
- "hcOnly": 51,
+ "registryTotal": 4141,
+ "sites": 1398,
+ "hcOnly": 50,
  "categories": {
   "stroke": 109,
   "injury": 94,
