@@ -1,19 +1,19 @@
 {
- "built": "2026-12-26T15:52:05Z",
+ "built": "2026-12-27T16:27:27Z",
  "country": "Canada",
  "area": "other",
- "studies": 2643,
+ "studies": 2649,
  "registryTotal": 4141,
  "sites": 6880,
- "hcOnly": 127,
+ "hcOnly": 133,
  "categories": {
-  "digestive": 216,
-  "genetic": 242,
-  "metabolic": 352,
-  "immune": 319,
-  "heart": 519,
+  "digestive": 217,
+  "genetic": 243,
+  "metabolic": 353,
+  "immune": 320,
+  "heart": 521,
   "women": 291,
-  "skin": 319,
+  "skin": 320,
   "blood": 112,
   "general": 182,
   "musculoskeletal": 451,
@@ -23,12 +23,12 @@
   "mental": 384,
   "healthy": 117,
   "pain": 422,
-  "infection": 203
+  "infection": 206
  },
  "kinds": {
   "obs": 483,
-  "treat": 1470,
-  "support": 621,
+  "treat": 1475,
+  "support": 622,
   "diag": 69
  },
  "source": "ClinicalTrials.gov API v2"
