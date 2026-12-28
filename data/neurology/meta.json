@@ -1,22 +1,22 @@
 {
- "built": "2026-12-27T16:27:27Z",
+ "built": "2026-12-28T20:21:21Z",
  "country": "Canada",
  "area": "neurology",
- "studies": 674,
- "registryTotal": 4141,
- "sites": 1398,
- "hcOnly": 50,
+ "studies": 672,
+ "registryTotal": 4135,
+ "sites": 1394,
+ "hcOnly": 49,
  "categories": {
-  "stroke": 109,
-  "injury": 94,
-  "childneuro": 60,
-  "dementia": 126,
+  "stroke": 110,
+  "injury": 93,
+  "childneuro": 59,
+  "dementia": 124,
   "movement": 75,
   "neuromuscular": 74,
-  "braintumour": 64,
+  "braintumour": 63,
   "neuroinfect": 4,
   "als": 22,
-  "sleep": 39,
+  "sleep": 40,
   "epilepsy": 26,
   "ms": 31,
   "headache": 23,
@@ -24,9 +24,9 @@
  },
  "kinds": {
   "obs": 128,
-  "treat": 403,
+  "treat": 400,
   "diag": 18,
-  "support": 125
+  "support": 126
  },
  "source": "ClinicalTrials.gov API v2"
 }
